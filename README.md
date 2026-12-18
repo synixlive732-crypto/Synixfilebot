@@ -82,4 +82,4 @@ restart             – Restart the bot
 
 ---
 
-<p align="center"><b> Hello Friends 🙏😉</b></p>
+<p align="center"><b> Hello Friends🌷 </b></p>
