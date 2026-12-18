@@ -31,7 +31,7 @@ INDEX_CAPTION = bool(environ.get('SAVE_CAPTION', True)) # Save caption db when i
 #Making it false will not save caption in db SO you can save some storage space
 
 
-PICS = (environ.get('PICS', 'https://github.com/synixlive732-crypto/Synixfilebot/blob/cf0e23c07519af2f511e30247d26df3ff2624a9e/IMG_1161.jpeg')).split()  # Sample pic
+PICS = (environ.get('PICS', 'https://github.com/synixlive732-crypto/Synixfilebot/blob/9bfd81a0f9a77be0f2a45830c5c1a4f53dd05bb0/IMG_1161.jpeg')).split()  # Sample pic
 NOR_IMG = environ.get("NOR_IMG", "https://graph.org/file/e20b5fdaf217252964202.jpg")
 MELCOW_PHOTO = environ.get("MELCOW_PHOTO", "https://graph.org/file/56b5deb73f3b132e2bb73.jpg")
 SPELL_IMG = environ.get("SPELL_IMG", "https://graph.org/file/13702ae26fb05df52667c.jpg")
