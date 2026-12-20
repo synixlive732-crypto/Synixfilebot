@@ -153,15 +153,15 @@ Nᴀᴍᴇ - {}
 
 ᴄʜᴇᴄᴋ ʏᴏᴜʀ sᴘᴇʟʟɪɴɢ ɪɴ ɢᴏᴏɢʟᴇ ᴀɴᴅ ᴛʀʏ ᴀɢᴀɪɴ 😃
 
-☺️ MOVIE REQUEST FORMAT ❤️
+☺️ MOVIE REQUEST FORMAT  ❤️
 
 🌷 EXAMPLE : VVAAN OR VVAAN 2026
 
 🙂‍↕️ SERIES REQUESR FORMAT 👇
 
-⚜️ EXAMPLE : LOKI S01 or LOKI S01E04 or LUCIFER S03E24
+🍀 EXAMPLE : LOKI S01 or LOKI S01E04 or LUCIFER S03E24
 
-🌸 CONTACT BOT OWNER https://t.me/SYNIX_SUMAIRA
+🐙 DONT USE':(!,./)</b>"""
     
     I_CUD_NT = """<b>ɪ ᴄᴏᴜʟᴅɴ'ᴛ ꜰɪɴᴅ ᴀɴʏ ᴍᴏᴠɪᴇ ʀᴇʟᴀᴛᴇᴅ ᴛᴏ {}.
 
