@@ -101,11 +101,11 @@ async def start(client, message):
         buttons = [[
                     InlineKeyboardButton('🔰 ᴀᴅᴅ ᴍᴇ ᴛᴏ ʏᴏᴜʀ ɢʀᴏᴜᴘ 🔰', url=f'http://t.me/{temp.U_NAME}?startgroup=true')
                 ],[
-                    InlineKeyboardButton(' SUPPORT 📢', callback_data='help'),
-                    InlineKeyboardButton(' ABOUT 📖', callback_data='about')
+                    InlineKeyboardButton(' ꜱᴜᴘᴘᴏʀᴛ  📢', callback_data='help'),
+                    InlineKeyboardButton(' ᴀʙᴏᴜᴛ 📖', callback_data='about')
                 ],[
-                    InlineKeyboardButton('TOP SEARCH MOVIE ⭐', callback_data="topsearch"),
-                    InlineKeyboardButton('PREMIUM 🎟', callback_data="premium_info"),
+                    InlineKeyboardButton('ᴛᴏᴘ ꜱᴇᴀʀᴄʜɪɴɢ  ⭐', callback_data="topsearch"),
+                    InlineKeyboardButton('ᴘʀᴇᴍɪᴜᴍ 🎟', callback_data="premium_info"),
                 ]]
         reply_markup = InlineKeyboardMarkup(buttons)
         current_time = datetime.now(pytz.timezone(TIMEZONE))
@@ -133,11 +133,11 @@ async def start(client, message):
         buttons = [[
                     InlineKeyboardButton('🔰 ᴀᴅᴅ ᴍᴇ ᴛᴏ ʏᴏᴜʀ ɢʀᴏᴜᴘ 🔰', url=f'http://t.me/{temp.U_NAME}?startgroup=true')
                 ],[
-                    InlineKeyboardButton(' SUPPORT 📢', callback_data='help'),
-                    InlineKeyboardButton(' ABOUT 📖', callback_data='about')
+                    InlineKeyboardButton(' ꜱᴜᴘᴘᴏʀᴛ  📢', callback_data='help'),
+                    InlineKeyboardButton(' ᴀʙᴏᴜᴛ 📖', callback_data='about')
                 ],[
-                    InlineKeyboardButton('TOP SEARCH MOVIE ⭐', callback_data="topsearch"),
-                    InlineKeyboardButton('PREMIUM 🎟', callback_data="premium_info"),
+                    InlineKeyboardButton('ᴛᴏᴘ ꜱᴇᴀʀᴄʜɪɴɢ  ⭐', callback_data="topsearch"),
+                    InlineKeyboardButton('ᴘʀᴇᴍɪᴜᴍ 🎟', callback_data="premium_info"),
                 ]]
         reply_markup = InlineKeyboardMarkup(buttons)
         current_time = datetime.now(pytz.timezone(TIMEZONE))
